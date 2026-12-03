@@ -1,12 +1,12 @@
 {
-  "latest_version": "2.1.0",
-  "build_number": 3,
+  "latest_version": "3.0.0",
+  "build_number": 5,
   "force_update": true,
-  "apk_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v2.1.0/streamo-v2.1.0.apk",
-  "apk_sha256": "3210874a639f40fe60d37f04f4704aa8fbdcf2948b2defb95d52ace7779379a4",
-  "windows_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v2.1.0/Streamo-Setup-v2.1.0.exe",
-  "windows_sha256": "3e0ef466228203c571ad17f7e7d920124fb61b7c4ffb1d0b365ba88f822d37f6",
-  "release_notes_en": "• Upgraded security protection, hardened credentials & PIN storage, and improved connection safety.\n• Fixed multiple bugs and enhanced overall stability, reliability, and performance.\n• Improved Windows Picture-in-Picture (PiP) controls and corner/edge resizing.\n• Added Split Screen mode, Backup & Restore, and quick return to Previous Channel.\n• Additional refinements and improvements.",
-  "release_notes_ar": "• رفع مستوى الحماية والأمان وتأمين بيانات الدخول والـ PIN وتقوية أمان الاتصالات.\n• إصلاح العديد من الأخطاء وتحسين الاستقرار والموثوقية والأداء العام.\n• تحسين تجربة Picture-in-Picture (PiP) على ويندوز وأزرار التحكم والتكبير والتصغير من الزوايا.\n• إضافة وضع الشاشة المقسومة (Split Screen)، والنسخ الاحتياطي والاستعادة (Backup & Restore)، والرجوع السريع للقناة السابقة.\n• وتحسينات وإضافات أخرى.",
-  "release_notes_fr": "• Renforcement de la sécurité, protection accrue des identifiants et du code PIN, et sécurité des connexions améliorée.\n• Correction de nombreux bugs et amélioration de la stabilité, de la fiabilité et des performances globales.\n• Amélioration du mode Picture-in-Picture (PiP) sous Windows avec contrôles et redimensionnement depuis les bords/coins.\n• Ajout du mode Split Screen, de la sauvegarde et restauration (Backup & Restore) et du retour rapide à la chaîne précédente.\n• Autres améliorations et ajouts."
+  "apk_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.0.0/streamo-v3.0.0.apk",
+  "apk_sha256": "80433df31b9708764b32729ecbf0c2093fe2099ad52a363082beb6d22bb882aa",
+  "windows_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.0.0/Streamo-Setup-v3.0.0.exe",
+  "windows_sha256": "b61bcf679b81046550b532f4ac54b4fa9780a118252d97518b46579fef5912d5",
+  "release_notes_en": "A major release bringing extensive improvements and new capabilities. Once the update is complete, please remove the previous version and enjoy the new release.",
+  "release_notes_ar": "إصدار رئيسي يتضمن تحديثات وتحسينات واسعة ومهمة. وبعد اكتمال التحديث، يُرجى إزالة النسخة السابقة والاستمتاع بالإصدار الجديد.",
+  "release_notes_fr": "Une mise à jour majeure apportant de nombreuses améliorations importantes. Une fois la mise à jour terminée, veuillez supprimer l'ancienne version et profiter de la nouvelle version."
 }
