@@ -2,12 +2,11 @@
   "latest_version": "3.0.0",
   "build_number": 5,
   "force_update": true,
-  "website_url": "https://mmf-apps.github.io/streamo/",
   "apk_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.0.0/streamo-v3.0.0.apk",
   "apk_sha256": "80433df31b9708764b32729ecbf0c2093fe2099ad52a363082beb6d22bb882aa",
   "windows_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.0.0/Streamo-Setup-v3.0.0.exe",
   "windows_sha256": "b61bcf679b81046550b532f4ac54b4fa9780a118252d97518b46579fef5912d5",
-  "release_notes_en": "A major release bringing extensive improvements and new capabilities. Once the update is complete, please remove the previous version and enjoy the new release.",
-  "release_notes_ar": "إصدار رئيسي يتضمن تحديثات وتحسينات واسعة ومهمة. وبعد اكتمال التحديث، يُرجى إزالة النسخة السابقة والاستمتاع بالإصدار الجديد.",
-  "release_notes_fr": "Une mise à jour majeure apportant de nombreuses améliorations importantes. Une fois la mise à jour terminée, veuillez supprimer l'ancienne version et profiter de la nouvelle version."
+  "release_notes_en": "A major release bringing extensive improvements and new capabilities. Once the update is complete, please remove the previous version and enjoy the new release.\n\nIf an issue occurs while downloading the update or it does not download, download the app fresh from the website: https://mmf-apps-97o.pages.dev/",
+  "release_notes_ar": "إصدار رئيسي يتضمن تحديثات وتحسينات واسعة ومهمة. وبعد اكتمال التحديث، يُرجى إزالة النسخة السابقة والاستمتاع بالإصدار الجديد.\n\nفي حال حدوث مشكلة أثناء تحميل التحديث أو إذا لم يكتمل التحميل، يُرجى تحميل البرنامج من جديد عبر الموقع: https://mmf-apps-97o.pages.dev/",
+  "release_notes_fr": "Une mise à jour majeure apportant de nombreuses améliorations importantes. Une fois la mise à jour terminée, veuillez supprimer l'ancienne version et profiter de la nouvelle version.\n\nEn cas de problème lors du téléchargement de la mise à jour ou si le téléchargement n'aboutit pas, téléchargez l'application à nouveau depuis le site : https://mmf-apps-97o.pages.dev/"
 }
