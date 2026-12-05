@@ -1,7 +1,7 @@
 {
   "latest_version": "3.1.0",
   "build_number": 6,
-  "force_update": true,
+  "force_update": false,
   "apk_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.1.0/streamo-v3.1.0.apk",
   "apk_sha256": "ce9493dd5611124ad0affa2f5d7e6b2755a7b2435bd7135fe76e8dde29e8430f",
   "windows_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.1.0/Streamo-Setup-v3.1.0.exe",
