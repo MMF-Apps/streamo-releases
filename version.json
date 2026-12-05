@@ -6,7 +6,7 @@
   "apk_sha256": "ce9493dd5611124ad0affa2f5d7e6b2755a7b2435bd7135fe76e8dde29e8430f",
   "windows_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.1.0/Streamo-Setup-v3.1.0.exe",
   "windows_sha256": "aa32affc93881172fb2efdeac6265a6506c2d50458154cfd8045ec30c9a107f8",
-  "release_notes_en": "Stalker portal support has been added along with major bug fixes, stability improvements, and performance optimizations. Once the update is complete, please remove the previous version and enjoy the new release.\n\nIf an issue occurs while downloading the update or it does not download, download the app fresh from the website: https://mmf-apps-97o.pages.dev/",
-  "release_notes_ar": "تمت إضافة دعم بوابة Stalker مع إصلاح العديد من المشاكل وتحسين الأداء والاستقرار بشكل ملحوظ. وبعد اكتمال التحديث، يُرجى إزالة النسخة السابقة والاستمتاع بالإصدار الجديد.\n\nفي حال حدوث مشكلة أثناء تحميل التحديث أو إذا لم يكتمل التحميل، يُرجى تحميل البرنامج من جديد عبر الموقع: https://mmf-apps-97o.pages.dev/",
-  "release_notes_fr": "La prise en charge du portail Stalker a été ajoutée ainsi que la correction de nombreux bugs et l'amélioration des performances et de la stabilité. Une fois la mise à jour terminée, veuillez supprimer l'ancienne version et profiter de la nouvelle version.\n\nEn cas de problème lors du téléchargement de la mise à jour ou si le téléchargement n'aboutit pas, téléchargez l'application à nouveau depuis le site : https://mmf-apps-97o.pages.dev/"
+ "release_notes_en": "Bug fixes and Stalker support added. If an issue occurs during the update, download from the website: https://mmf-apps-97o.pages.dev/",
+  "release_notes_ar": "تم إصلاح الأخطاء وإضافة Stalker. إذا حدثت مشكلة أثناء التحديث، قم بالتحميل من الموقع: https://mmf-apps-97o.pages.dev/",
+  "release_notes_fr": "Correction des bugs et ajout de Stalker. En cas de problème lors de la mise à jour, téléchargez depuis le site : https://mmf-apps-97o.pages.dev/"
 }
