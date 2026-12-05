@@ -1,12 +1,12 @@
 {
-  "latest_version": "3.0.0",
-  "build_number": 5,
+  "latest_version": "3.1.0",
+  "build_number": 6,
   "force_update": true,
-  "apk_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.0.0/streamo-v3.0.0.apk",
-  "apk_sha256": "80433df31b9708764b32729ecbf0c2093fe2099ad52a363082beb6d22bb882aa",
-  "windows_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.0.0/Streamo-Setup-v3.0.0.exe",
-  "windows_sha256": "b61bcf679b81046550b532f4ac54b4fa9780a118252d97518b46579fef5912d5",
-  "release_notes_en": "A major release bringing extensive improvements and new capabilities. Once the update is complete, please remove the previous version and enjoy the new release.\n\nIf an issue occurs while downloading the update or it does not download, download the app fresh from the website: https://mmf-apps-97o.pages.dev/",
-  "release_notes_ar": "إصدار رئيسي يتضمن تحديثات وتحسينات واسعة ومهمة. وبعد اكتمال التحديث، يُرجى إزالة النسخة السابقة والاستمتاع بالإصدار الجديد.\n\nفي حال حدوث مشكلة أثناء تحميل التحديث أو إذا لم يكتمل التحميل، يُرجى تحميل البرنامج من جديد عبر الموقع: https://mmf-apps-97o.pages.dev/",
-  "release_notes_fr": "Une mise à jour majeure apportant de nombreuses améliorations importantes. Une fois la mise à jour terminée, veuillez supprimer l'ancienne version et profiter de la nouvelle version.\n\nEn cas de problème lors du téléchargement de la mise à jour ou si le téléchargement n'aboutit pas, téléchargez l'application à nouveau depuis le site : https://mmf-apps-97o.pages.dev/"
+  "apk_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.1.0/streamo-v3.1.0.apk",
+  "apk_sha256": "ce9493dd5611124ad0affa2f5d7e6b2755a7b2435bd7135fe76e8dde29e8430f",
+  "windows_url": "https://github.com/MMF-Apps/streamo-releases/releases/download/v3.1.0/Streamo-Setup-v3.1.0.exe",
+  "windows_sha256": "aa32affc93881172fb2efdeac6265a6506c2d50458154cfd8045ec30c9a107f8",
+  "release_notes_en": "Stalker portal support has been added along with major bug fixes, stability improvements, and performance optimizations. Once the update is complete, please remove the previous version and enjoy the new release.\n\nIf an issue occurs while downloading the update or it does not download, download the app fresh from the website: https://mmf-apps-97o.pages.dev/",
+  "release_notes_ar": "تمت إضافة دعم بوابة Stalker مع إصلاح العديد من المشاكل وتحسين الأداء والاستقرار بشكل ملحوظ. وبعد اكتمال التحديث، يُرجى إزالة النسخة السابقة والاستمتاع بالإصدار الجديد.\n\nفي حال حدوث مشكلة أثناء تحميل التحديث أو إذا لم يكتمل التحميل، يُرجى تحميل البرنامج من جديد عبر الموقع: https://mmf-apps-97o.pages.dev/",
+  "release_notes_fr": "La prise en charge du portail Stalker a été ajoutée ainsi que la correction de nombreux bugs et l'amélioration des performances et de la stabilité. Une fois la mise à jour terminée, veuillez supprimer l'ancienne version et profiter de la nouvelle version.\n\nEn cas de problème lors du téléchargement de la mise à jour ou si le téléchargement n'aboutit pas, téléchargez l'application à nouveau depuis le site : https://mmf-apps-97o.pages.dev/"
 }
